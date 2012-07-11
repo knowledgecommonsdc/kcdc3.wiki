@@ -1,0 +1,1 @@
+Welcome to the kcdc3 wiki!
