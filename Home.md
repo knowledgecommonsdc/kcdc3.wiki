@@ -1,1 +1,1 @@
-Welcome to the kcdc3 wiki!
+* [Data structure](https://github.com/knowledgecommonsdc/kcdc3/wiki/Data-structure)
