@@ -1,24 +1,26 @@
+
   
 # Models  
   
-> We have Sessions, Events, Registrations, and Users:  
->  Session (1)----(many) Event (1)----(many) Registration (many)----(1) User  
+We have Sessions, Events, Registrations, and Users:  
+
+	Session (1)----(many) Event (1)----(many) Registration (many)----(1) User  
   
   
 ## Session  
   
-> A session is a grouping of Events (classes).  
+A session is a grouping of Events (classes).  
   
-name # human-readable name for the class  
-start_date = DateField   
-end_date = DateField   
-registration_status (allow, prevent)  # controls whether registration is possible or not  
+	name # human-readable name for the class  
+	start_date = DateField   
+	end_date = DateField   
+	registration_status (allow, prevent)  # controls whether registration is possible or not  
   
   
 ## Event  
   
-> An event is a class or a special event. Usually an Event is associated with many Registrations.  
-  We’re calling it an Event because “class” would get confusing.  
+An event is a class or a special event. Usually an Event is associated with many Registrations.  
+We’re calling it an Event because “class” would get confusing.  
   
 ### Site Structure  
 	slug = SlugField  # last part of the URL  
@@ -46,8 +48,8 @@ registration_status (allow, prevent)  # controls whether registration is possibl
 	facilitator = ManyToManyField(User)  
 ### Registration
 	registration_status (auto, allow, prevent, hide)  
-auto follows the session/week; allow and prevent let admins force opening or closing;   
-hide conceals the registration forms entirely)  
+		auto follows the session/week; allow and prevent let admins force opening or closing;   
+		hide conceals the registration forms entirely)  
 	type ("class","event")  # regular class or special event? we display them differently. Defaults to "class"  
 	max_students = IntegerField  
 	waitlist_status = Boolean  # is there a waitlist? defaults to true  
@@ -55,7 +57,7 @@ hide conceals the registration forms entirely)
 	instructions = TextField  # rich text w image uploads  
 	email_instructions = TextField  # students receive this when they register; also shown to registered students on the site  
 ### Documentation
-writeup = TextField  # rich text w image uploads  
+	writeup = TextField  # rich text w image uploads  
 ### Administrative
 	admin_location_cleared = BooleanField  # for organizer use  
 	admin_notes = TextField  # for organizer communication  
@@ -68,53 +70,53 @@ writeup = TextField  # rich text w image uploads
   
 ## Registration  
   
-> A Registration associates a User (student) with an Event (class).  
+A Registration associates a User (student) with an Event (class).  
+ 
+When a student signs up for an event, that creates a Registration object  
+ linking the student and the event. If the student cancels, we record a   
+ cancellation date but retain the object so that we know how many people   
+ cancelled, and when. We can also make notes and mark people absent.  
+ 
+Implementation note: if someone cancels, then rejoins, there will still  
+ be a Registration existing for that student. Set date_cancelled to null  
+ and update date_registered.  
   
-> When a student signs up for an event, that creates a Registration object  
-  linking the student and the event. If the student cancels, we record a   
-  cancellation date but retain the object so that we know how many people   
-  cancelled, and when. We can also make notes and mark people absent.  
-  
-> Implementation note: if someone cancels, then rejoins, there will still  
-  be a Registration existing for that student. Set date_cancelled to null  
-  and update date_registered.  
-	  
-student = ForeignKey(User)  # which student signed up for the class?  
-date_registered = DateTimeField  # when the person registered  
-student_notes = TextField  # special requests from the student  
-date_cancelled = DateTimeField  # when did the student cancel? defaults to null  
-absent = boolean  # lets teachers/facilitators mark people absent; defaults to null  
-admin_notes = TextField  # for organizer communication  
-  
+	student = ForeignKey(User)  # which student signed up for the class?  
+	date_registered = DateTimeField  # when the person registered  
+	student_notes = TextField  # special requests from the student  
+	date_cancelled = DateTimeField  # when did the student cancel? defaults to null  
+	absent = boolean  # lets teachers/facilitators mark people absent; defaults to null  
+	admin_notes = TextField  # for organizer communication  
+ 
   
 ## User  
   
-> This data type comes built-in to Django.   
-  We need to take a closer look.  
+This data type comes built-in to Django.   
+We need to take a closer look.  
   
-Basic fields (probably built in):  
-  firstname  
-  lastname  
-  email = EmailField  
-  address1  
-  address2  
-  city  
-  state  
-  zip  
-  phone  
-Teacher bios:  
-  bio = TextArea; can include images  # editable by organizers  
-  photo = ImageField  # editable by organizers  
-  public_email = BooleanField  # can we show their email on the website? defaults to false    
-Administrative:  
-  admin_notes = TextField  # for organizer communication  
+### Basic fields (probably built in)  
+	firstname  
+	lastname  
+	email = EmailField  
+	address1  
+	address2  
+	city  
+	state  
+	zip  
+	phone  
+### Teacher bios:  
+	bio = TextArea; can include images  # editable by organizers  
+	photo = ImageField  # editable by organizers  
+	public_email = BooleanField  # can we show their email on the website? defaults to false    
+### Administrative:  
+	admin_notes = TextField  # for organizer communication  
   
   
   
 Class/calendar admin interface  
 ==============================  
   
-> Possibly frontend; possibly frontend and backend.  
+Possibly frontend; possibly frontend and backend.  
   
 ## Teachers, organizers, and facilitators can:   
 - See roster and waitlist  
