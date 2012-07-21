@@ -20,10 +20,10 @@ registration_status (allow, prevent)  # controls whether registration is possibl
 > An event is a class or a special event. Usually an Event is associated with many Registrations.  
   We’re calling it an Event because “class” would get confusing.  
   
-Site Structure:  
+### Site Structure  
 	slug = SlugField  # last part of the URL  
 	featured = BooleanField  # show on the front page  
-Presentation:  
+### Presentation
 	session = ForeignKey(Session)  # which session is this event a part of?  
 	title  # regular title of the event  
 	short_title  # used when full title won't fit  
@@ -31,7 +31,7 @@ Presentation:
 	description = TextField  # rich text w image uploads  
 	thumbnail = ImageField  
 	main_image = ImageField  
-Logistics:  
+### Logistics  
 	date = DateTimeField  
 	additional_meetings  # additional DateTimeFields for automation (*how*?); details go in the description  
 	location_description  # always shown on website  
@@ -44,7 +44,7 @@ Logistics:
 	kcdc_event = boolean  # Is it a KCDC-run event? If not, show disclaimers. Defaults to true.   
 	teacher = ManyToManyField(User)  
 	facilitator = ManyToManyField(User)  
-Registration:  
+### Registration
 	registration_status (auto, allow, prevent, hide)  
 auto follows the session/week; allow and prevent let admins force opening or closing;   
 hide conceals the registration forms entirely)  
@@ -54,16 +54,16 @@ hide conceals the registration forms entirely)
 	registration = ForeignKey(Registration)  # associates many registration events w this class  
 	instructions = TextField  # rich text w image uploads  
 	email_instructions = TextField  # students receive this when they register; also shown to registered students on the site  
-Documentation:  
-	writeup = TextField  # rich text w image uploads  
-Administrative:  
+### Documentation
+writeup = TextField  # rich text w image uploads  
+### Administrative
 	admin_location_cleared = BooleanField  # for organizer use  
 	admin_notes = TextField  # for organizer communication  
 	  
-# There are several kinds of instructions for each Event:   
-# The course page always opens with the "description".  
-# Before the class meets, all users see the "instructions".  
-# After the class meets, all users see the "writeup" (but can switch back to instructions too).  
+> There are several kinds of instructions for each Event:   
+> The course page always opens with the "description".  
+> Before the class meets, all users see the "instructions".  
+> After the class meets, all users see the "writeup" (but can switch back to instructions too).  
   
   
 ## Registration  
