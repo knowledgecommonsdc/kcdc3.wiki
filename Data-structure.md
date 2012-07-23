@@ -85,7 +85,7 @@ Implementation note: if someone cancels, then rejoins, there will still
 	date_registered = DateTimeField  # when the person registered  
 	student_notes = TextField  # special requests from the student  
 	date_cancelled = DateTimeField  # when did the student cancel? defaults to null  
-	absent = boolean  # lets teachers/facilitators mark people absent; defaults to null  
+	attended = boolean  # lets teachers/facilitators mark people absent; false means absent; defaults to null  
 	admin_notes = TextField  # for organizer communication  
  
   
