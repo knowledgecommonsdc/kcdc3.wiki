@@ -21,6 +21,7 @@ Build a basic classes app, with registration, email notifications, and user acco
 	- Create email forms.
 - Set up user registration system.
 	- Refine fields.
+- Refine code.
 	
 ### Set up servers + deploy site.
 - Plan server structure.
