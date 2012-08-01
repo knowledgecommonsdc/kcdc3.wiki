@@ -5,8 +5,8 @@
 Build a basic classes app, with registration, email notifications, and user accounts, to live at `classes.knowledgecommonsdc.org`. For this session, main site, blog, previous classes, and contact forms will continue to be hosted on the ExpressionEngine site at `knowledgecommonsdc.org`.
 
 ### Build classes app.
-- <strike>Plan flow and data structures.</strike>
-- <strike>Build basic registration/waitlist functionality.</strike>
+- <s>Plan flow and data structures.</s>
+- <s>Build basic registration/waitlist functionality.</s>
 - Add all data fields.
 - Rebuild public site templates.
 - Build confirmation emails.
