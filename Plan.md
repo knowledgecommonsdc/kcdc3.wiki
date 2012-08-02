@@ -10,10 +10,9 @@ Build a basic classes app, with registration, email notifications, and user acco
 - Build confirmation emails.
 - Build reminder email system.
 - <s>Refine admin interface.</s>
-- Build teacher-facilitator interface (front end for now).
-	- Create lists of registered students.
-- Set up user registration system.
-	- Refine fields.
+- Build basic teacher-facilitator area.  
+_Can see lists of students and edit attendance_
+- Set up user registration system w better fields.
 	
 ### Set up servers + deploy site
 - Plan server structure.
@@ -31,9 +30,12 @@ Build a basic classes app, with registration, email notifications, and user acco
 ### Classes app
 - Improve admin site
     - Add friendlier display of teachers, facilitators, and registrations
+    - Add direct links to teacher/facilitator area
 - Improve teacher/facilitator area
     - Add email-class function
+    - Add graphical displays
 - Clean up code
+- Add multisession support
 
 ### Build CMS for main site 
 - Convert project to Mezzanine.
