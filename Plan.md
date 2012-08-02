@@ -14,7 +14,6 @@ Build a basic classes app, with registration, email notifications, and user acco
 	- Create lists of registered students.
 - Set up user registration system.
 	- Refine fields.
-- Refine code.
 	
 ### Set up servers + deploy site
 - Plan server structure.
@@ -29,11 +28,12 @@ Build a basic classes app, with registration, email notifications, and user acco
 
 ## For December 2012 (or earlier)
 
-### Improve admin site
-- Add friendlier display of teachers, facilitators, and registrations
-
-### Improve teacher/facilitator area
-- Add email-class function
+### Classes app
+- Improve admin site
+    - Add friendlier display of teachers, facilitators, and registrations
+- Improve teacher/facilitator area
+    - Add email-class function
+- Clean up code
 
 ### Build CMS for main site 
 - Convert project to Mezzanine.
