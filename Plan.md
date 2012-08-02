@@ -7,12 +7,13 @@ Build a basic classes app, with registration, email notifications, and user acco
 - <s>Build basic registration/waitlist functionality.</s>
 - Add all data fields w rich text.
 - Rebuild public site templates.
-- Build confirmation emails.
+- <s>Build confirmation emails.</s>
 - Build reminder email system.
 - <s>Refine admin interface.</s>
 - Build basic teacher-facilitator area.  
 _Can see lists of students and edit attendance_
 - Set up user registration system w better fields.
+- Clean up code (lightly)
 	
 ### Set up servers + deploy site
 - Plan server structure.
