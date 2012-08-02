@@ -1,4 +1,3 @@
-
 ## For September 2012
 
 Build a basic classes app, with registration, email notifications, and user accounts, to live at `classes.knowledgecommonsdc.org`. For this session, main site, blog, previous classes, and contact forms will continue to be hosted on the ExpressionEngine site at `knowledgecommonsdc.org`.
@@ -25,8 +24,8 @@ Build a basic classes app, with registration, email notifications, and user acco
 - Point DNS at new server.
 
 ### Test
-
-***
+- Populate site w test data
+- Ask Dojo and volunteers to test
 
 ## For December 2012 (or earlier)
 
