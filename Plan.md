@@ -13,7 +13,7 @@ Build a basic classes app, with registration, email notifications, and user acco
 - Build basic teacher-facilitator area.  
 _Can see lists of students and edit attendance_
 - Set up user registration system w better fields.
-- Clean up code (lightly)
+- Clean up code
 	
 ### Set up servers + deploy site
 - Plan server structure.
@@ -35,7 +35,7 @@ _Can see lists of students and edit attendance_
 - Improve teacher/facilitator area
     - Add email-class function
     - Add graphical displays
-- Clean up code
+- Clean up code (more thoroughly)
 - Add multisession support
 
 ### Build CMS for main site 
