@@ -1,29 +1,23 @@
 
-
 ## For September 2012
 
 Build a basic classes app, with registration, email notifications, and user accounts, to live at `classes.knowledgecommonsdc.org`. For this session, main site, blog, previous classes, and contact forms will continue to be hosted on the ExpressionEngine site at `knowledgecommonsdc.org`.
 
-### Build classes app.
+### Build classes app
 - <s>Plan flow and data structures.</s>
 - <s>Build basic registration/waitlist functionality.</s>
-- Add all data fields.
+- Add all data fields w rich text.
 - Rebuild public site templates.
 - Build confirmation emails.
 - Build reminder email system.
-- Refine admin interface.
-	- Move to Grappelli
-	- Break parts of the class page into tabs or pages.
-	- Display teachers in more concise list w names.
-	- Display list of students w names.
-- Build teacher-facilitator interface.
+- <s>Refine admin interface.</s>
+- Build teacher-facilitator interface (front end for now).
 	- Create lists of registered students.
-	- Create email forms.
 - Set up user registration system.
 	- Refine fields.
 - Refine code.
 	
-### Set up servers + deploy site.
+### Set up servers + deploy site
 - Plan server structure.
 - Set up production server and dev server.
 - Switch to production database.
@@ -36,7 +30,13 @@ Build a basic classes app, with registration, email notifications, and user acco
 
 ## For December 2012 (or earlier)
 
-### Build CMS for main site. 
+### Improve admin site
+- Add friendlier display of teachers, facilitators, and registrations
+
+### Improve teacher/facilitator area
+- Add email-class function
+
+### Build CMS for main site 
 - Convert project to Mezzanine.
 - Set up Mezzanine structure.
 - Convert EE templates to Django templates.
