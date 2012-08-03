@@ -5,7 +5,7 @@ Build a basic classes app, with registration, email notifications, and user acco
 ### Build classes app
 - <s>Plan flow and data structures.</s>
 - <s>Build basic registration/waitlist functionality.</s>
-- Add all data fields w rich text.
+- <s>Add all data fields w rich text.</s>
 - Rebuild public site templates.
 - <s>Build confirmation emails.</s>
 - Build reminder email system.
