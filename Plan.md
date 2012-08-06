@@ -23,7 +23,7 @@ _Can see lists of students and edit attendance_
 - Point DNS at new server.
 
 ### Test
-- Populate site w test data
+- Populate site w initial data
 - Ask Dojo and volunteers to test
 
 ## For December 2012 (or earlier)
@@ -39,8 +39,7 @@ _Can see lists of students and edit attendance_
 - Add multisession support
 
 ### Build CMS for main site 
-- Convert project to Mezzanine.
-- Set up Mezzanine structure.
+- Create content app.
 - Convert EE templates to Django templates.
 - Migrate content.
 
