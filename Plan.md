@@ -7,34 +7,37 @@ Build a basic classes app, with registration, email notifications, and user acco
 - <s>Build basic registration/waitlist functionality.</s>
 - <s>Add all data fields w rich text.</s>
 - <s>Build confirmation emails.</s>
-- Build reminder email system.
 - <s>Refine admin interface.</s>
-- Build basic teacher-facilitator area (class lists and attendance edits).  
-- Set up user registration system w better fields.
+- <s>Build basic facilitator area (class lists and attendance edits).</s>  
+- <s>Set up user registration system w better fields.</s>
 - Clean up code
-- Rebuild public site templates.
+- <s>Rebuild public site templates.</s>
 	
 ### Set up servers + deploy site
-- Plan server structure.
-- Set up production server and dev server.
-- Switch to production database.
-- Move files and database.
-- Point DNS at new server.
-
+- <s>Plan server structure.</s>
+- <s>Set up production server and dev server.</s>
+- <s>Switch to production database.</s>
+- Migrate classes.
+- <s>Point DNS at new server.</s>
+- Modify navigation on old site.
+ 
 ### Test
-- Populate site w initial data
-- Ask Dojo and volunteers to test
+- <s>Initial testing.</s>
+- Testing by Dojo.
 
 ## For December 2012 (or earlier)
 
+- Set up proper dev/staging/test workflow.
+
 ### Classes app
+- Build reminder email system.
 - Improve admin site
     - Add friendlier display of teachers, facilitators, and registrations
     - Add direct links to teacher/facilitator area
 - Improve teacher/facilitator area
     - Add email-class function
     - Add graphical displays
-- Clean up code (more thoroughly)
+- Clean up and audit code (more thoroughly)
 - Add multisession support
 
 ### Build CMS for main site 
