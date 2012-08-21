@@ -32,3 +32,82 @@ Organizers can use the admin interface to add classes and edit details.
 * *Removed* events do not appear on the website. Internally, we understand that these events have been de-published for some reason. (Under our workflow, we try to avoid deleting information outright.)
 
 **Featured**: if this box is checked, the event is more likely to appear on the front page of the site.
+
+### Teachers/facilitators
+
+**Teacher bios**: click on the magnifying glass to select a teacher bio from a list or to add a new entry. Delete the teacher ID in the box to remove a teacher. (See **Teachers** for more details.)
+
+**Facilitators**: to assign a facilitator to a class, click on the magnifying glass and find the facilitator's account. The facilitator will be able to review enrollment for the class. It's generally easiest to have facilitators sign up, and then give them access.
+
+### Description
+
+**Summary**: a few sentences about the class. Appears on the class list page but *not* on the class detail page. Ideally brief and containing a minimum of formatting.
+
+**Description**: extended information about a class.
+
+**Thumbnail**: a small image that appears in the class listings (200 px x 200 px maximum).
+
+**Main image**: a larger image that appears in the class detail page (660 px width maximum).
+
+### More pre-class details and additional dates
+
+**Pre-class details**: this text appears later on the class detail page.
+
+**Notes about additional meetings**: if a class meets more than once, write a note here. Describe the class' additional meetings, and provide dates, times, and -- if necessary -- locations.
+
+### Automatic email messages
+
+When students register, join the waitlist, or are promoted from the waitlist, they receive email messages from the system. By default, these messages include:
+
+* A thank-you
+* The class name
+* The class date and time
+* Text about any additional meetings
+* Location information, including full addresses for all locations
+* A link back to the course page
+
+You can add additional information to the messages.
+
+**Extra text for welcome email**: put plain text addenda to the welcome messages here.
+
+### Post-class documentation
+
+**Documentation**: a rich-text field for retrospective information.
+
+### Registration
+
+**Max students**: number of students who can enroll before the class goes to waitlist or closes. (Defaults to 999 -- leave this at 999 in order to allow nearly-unlimited registrations.) [Later, we will fix this so that a blank field means unlimited.]
+
+**Registration status**: controls whether registration buttons are available for students.
+
+* *Follow session settings*: automatically open/close registration based on the settings for the class' session.
+* *Allow registration*: students can register.
+* *Prevent registration*: students cannot register. Enrolled students can cancel, and students will be promoted from the waitlist if spaces become available.
+* *Hide registration forms*: *not yet implemented.*
+
+Registration and cancellation are disabled after a class' first meeting.
+
+**Use waitlist**: if checked, students can add themselves to a waitlist after the class reaches capacity. The site manages the waitlist automatically, enrolling and notifying students when spaces become available.
+
+**Registration count** and **Waitlist count**: read-only summaries of the number of students.
+
+### Registrations
+
+This area allows direct access to student registrations. The information can be useful, but it is presented in a more usable and user-friendly form in the **Facilitator area**. We should rarely have to add registrations, and we never delete real user registrations. Add/delete registrations only if you are absolutely certain that you know what you are doing.
+
+About the only thing that you are likely to use in this area is the attendance field. That, too, will move to the **Facilitator area** as we improve the site.
+
+**Student**: user who's registered.
+
+**Date registered**: when the user signed up (set to `(none)` if the user was added manually).
+
+**Waitlist**: is the student on the waitlist? (read-only)
+
+**Cancelled**: has this registration been cancelled? (Changing this value does *not* email the student; nor does it update the waitlist.)
+
+**Attended**: did the student come to class? This field is the only one that you are likely to use.
+
+* *Unknown* (default)
+* *Yes*
+* *No*
+
