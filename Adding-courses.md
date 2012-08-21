@@ -80,10 +80,10 @@ You can add additional information to the messages.
 
 **Registration status**: controls whether registration buttons are available for students.
 
-* *Follow session settings*: automatically open/close registration based on the settings for the class' session.
-* *Allow registration*: students can register.
-* *Prevent registration*: students cannot register. Enrolled students can cancel, and students will be promoted from the waitlist if spaces become available.
-* *Hide registration forms*: *not yet implemented.*
+* *Auto*: automatically open/close registration based on the settings for the class' session.
+* *Allow*: students can register.
+* *Prevent*: students cannot register. Enrolled students can cancel, and students will be promoted from the waitlist if spaces become available.
+* *Hide forms*: *not yet implemented.*
 
 Registration and cancellation are disabled after a class' first meeting.
 
