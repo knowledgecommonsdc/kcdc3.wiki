@@ -15,7 +15,7 @@ The facilitator information page also shows lists of student emails in comma-sep
 Remember to CC: the contact@knowledgecommonsdc.org address for all student correspondence. We've added the main KCDC address to the end of the address lists to save you time.
 
 
-### Future features
+### Future
 
 We will add email forms and attendance records, probably later in fall 2012.
 
