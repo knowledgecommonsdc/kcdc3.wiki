@@ -18,7 +18,7 @@ Organizers can use the admin interface to add classes and edit details.
 
 **First meeting**: date and time when the first class meeting starts. The time field requires 24-hour (military) time on the admin site, but it displays a.m./p.m. times on the public pages. [We will change this to 12-hour time.]
 
-**Type**: "Class", "Event", or "Non-KCDC Event".
+**Type**: `Class`, `Event`, or `Non-KCDC Event`.
 
 **Session**: Choose a session that this event should be part of. Customarily, all events are nominally part of a session. Usually events after the closing party become part of the next session.
 
@@ -26,18 +26,18 @@ Organizers can use the admin interface to add classes and edit details.
 
 **Status**: controls where this event should appear on the site.
 
-* *Published* events show up in listings. Most events should use this setting.
-* *Hidden* events do not appear in listings, but remain visible to anyone who knows the right address.
-* *Draft* events are not visible on the website.
-* *Removed* events do not appear on the website. Internally, we understand that these events have been de-published for some reason. (Under our workflow, we try to avoid deleting information outright.)
+* `Published` events show up in listings. Most events should use this setting.
+* `Hidden` events do not appear in listings, but remain visible to anyone who knows the right address.
+* `Draft` events are not visible on the website.
+* `Removed` events do not appear on the website. Internally, we understand that these events have been de-published for some reason. (Under our workflow, we try to avoid deleting information outright.)
 
 **Featured**: if this box is checked, the event is more likely to appear on the front page of the site.
 
 ### Teachers/facilitators
 
-**Teacher bios**: click on the magnifying glass to select a teacher bio from a list or to add a new entry. Delete the teacher ID in the box to remove a teacher. (See **Teachers** for more details.)
+**Teacher bios**: click on the magnifying glass to select a teacher bio from a list or to add a new entry. Delete the teacher ID in the box to remove a teacher. You can add more than one teacher -- click the magnifying glass to add additional bios. (See **Teachers** for more details.)
 
-**Facilitators**: to assign a facilitator to a class, click on the magnifying glass and find the facilitator's account. The facilitator will be able to review enrollment for the class. It's generally easiest to have facilitators sign up, and then give them access.
+**Facilitators**: to assign a facilitator to a class, click on the magnifying glass and find the facilitator's account. The facilitator will be able to review enrollment for the class. As with teacher bios, you can add more than one facilitator. It's generally easiest to have facilitators sign up, and then give them access.
 
 ### Description
 
@@ -80,10 +80,10 @@ You can add additional information to the messages.
 
 **Registration status**: controls whether registration buttons are available for students.
 
-* *Auto*: automatically open/close registration based on the settings for the class' session.
-* *Allow*: students can register.
-* *Prevent*: students cannot register. Enrolled students can cancel, and students will be promoted from the waitlist if spaces become available.
-* *Hide forms*: *not yet implemented.*
+* `Auto`: automatically open/close registration based on the settings for the class' session.
+* `Allow`: students can register.
+* `Prevent`: students cannot register. Enrolled students can cancel, and students will be promoted from the waitlist if spaces become available.
+* `Hide forms`: *not yet implemented.*
 
 Registration and cancellation are disabled after a class' first meeting.
 
@@ -107,9 +107,9 @@ About the only thing that you are likely to use in this area is the attendance f
 
 **Attended**: did the student come to class? This field is the only one that you are likely to use.
 
-* *Unknown* (default)
-* *Yes*
-* *No*
+* `Unknown` (default)
+* `Yes`
+* `No`
 
 ***
 
