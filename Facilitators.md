@@ -1,6 +1,6 @@
 Facilitators and organizers can view lists of registered and waitlisted students.
 
-#### To see registrations for a class
+#### View registrations for a class
 
 1. Find the class information page.
 
@@ -8,7 +8,7 @@ Facilitators and organizers can view lists of registered and waitlisted students
 
 3. The facilitator information page provides tables of currently-registered students, along with a table of all the students who are on the waitlist.
 
-#### Emailing students
+#### Email students
 
 The facilitator information page also shows lists of student emails in comma-separated form, ready for pasting into an email client. There's one list for registered students and another list for waitlisted people. *These lists will change as students add, drop, or are promoted from the waitlist.* 
 
