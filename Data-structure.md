@@ -1,4 +1,3 @@
-
   
 # Models  
   
@@ -18,11 +17,15 @@ We’re calling it an Event because “class” would get confusing.
 
 ## Location
 
-A place where classes are held. An event has (at the moment) one location. One location can be associated with many events.
+A place where classes are held. An event has one location. Any multi-location classes will be marked at the location of the first meeting, with details to follow in course text. One location can be associated with many events.
+
+	Location (1)----(many) Event
 
 ## Teacher Bio
 
-Teacher bios describe our instructors in detail, with a short bio profile, a name, and a web address. Teacher bios don't have to be associated with users, although we can match a user to a bio.
+Teacher bios describe our instructors in detail, with a short bio profile, a name, and a web address. Teacher bios don't have to be associated with users, although we can match a user to a bio. Users are intermediate objects connecting bios to Events.
+
+	Bio (1)----(1) User (1)----(many) Event
 
 ## Registration  
   
@@ -41,7 +44,7 @@ Implementation note: if someone cancels, then rejoins, there will still
   
 Users comes built-in to Django. We are adding additional user profile fields with Userena. 
 
-  
+	Profile (1)----(1) User
   
 Class/calendar admin interface  
 ==============================  
