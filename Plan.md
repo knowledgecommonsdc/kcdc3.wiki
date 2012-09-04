@@ -10,20 +10,19 @@ Build a basic classes app, with registration, email notifications, and user acco
 - <s>Refine admin interface.</s>
 - <s>Build basic facilitator area (class lists and attendance edits).</s>  
 - <s>Set up user registration system w better fields.</s>
-- Clean up code
 - <s>Rebuild public site templates.</s>
 	
 ### Set up servers + deploy site
 - <s>Plan server structure.</s>
 - <s>Set up production server and dev server.</s>
 - <s>Switch to production database.</s>
-- Migrate classes.
+- <s>Migrate classes.</s>
 - <s>Point DNS at new server.</s>
-- Modify navigation on old site.
+- <s>Modify navigation on old site.</s>
  
 ### Test
 - <s>Initial testing.</s>
-- Testing by Dojo.
+- <s>Testing by Dojo.</s>
 
 ## For December 2012 (or earlier)
 
@@ -41,7 +40,7 @@ Build a basic classes app, with registration, email notifications, and user acco
 - Add multisession support
 
 ### Build CMS for main site 
-- Create content app.
+- Create content app. Can be quite simple.
 - Convert EE templates to Django templates.
 - Migrate content.
 
@@ -49,4 +48,3 @@ Build a basic classes app, with registration, email notifications, and user acco
 
 ### Previous classes
 - Decide what to do with classes from past sessions.
-
