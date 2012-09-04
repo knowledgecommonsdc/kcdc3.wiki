@@ -1,8 +1,8 @@
 ### How to use the site
 
-* [Facilitator information](https://github.com/knowledgecommonsdc/kcdc3/wiki/Facilitators)
-* [Adding courses](https://github.com/knowledgecommonsdc/kcdc3/wiki/Adding-courses)
-* [Manually canceling a registration](https://github.com/knowledgecommonsdc/kcdc3/wiki/Manually-canceling-a-registration)
+* [Facilitators: get class lists and student emails](https://github.com/knowledgecommonsdc/kcdc3/wiki/Facilitators)
+* [Add a course](https://github.com/knowledgecommonsdc/kcdc3/wiki/Adding-courses)
+* [Manually cancel a registration](https://github.com/knowledgecommonsdc/kcdc3/wiki/Manually-canceling-a-registration)
 
 ### Project coordination
 
