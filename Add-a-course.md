@@ -28,8 +28,8 @@ Organizers can use the admin interface to add classes and edit details.
 
 * `Published` events show up in listings. Most events should use this setting.
 * `Hidden` events do not appear in listings, but remain visible to anyone who knows the right address.
-* `Draft` events are not visible on the website.
-* `Removed` events do not appear on the website. Internally, we understand that these events have been de-published for some reason. (Under our workflow, we try to avoid deleting information outright.)
+* `Draft` events are not visible on the website at all. *To be implemented fully; right now they just don't show up in listings.*
+* `Removed` events do not appear on the website. Internally, we understand that these events have been de-published for some reason. (Under our workflow, we try to avoid deleting information outright.) *To be implemented fully; right now they just don't show up in listings.*
 
 **Featured**: if this box is checked, the event is more likely to appear on the front page of the site.
 
@@ -112,4 +112,3 @@ About the only thing that you are likely to use in this area is the attendance f
 * `No`
 
 ***
-
