@@ -8,7 +8,7 @@ We have Sessions, Events, Registrations, and Users:
   
 ## Session  
   
-A session is a grouping of Events (classes).  
+A session is a grouping of Events (classes). Events in `current` sessions will appear on the front of the Classes and Events page. Sessions marked as `Past or Future` show on archive pages, and `Hidden` sessions do not appear at all.
   
 ## Event  
   
