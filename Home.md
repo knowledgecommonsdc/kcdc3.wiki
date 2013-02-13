@@ -1,4 +1,4 @@
-### How to use the site
+### Start using the site
 
 * [For facilitators: get class lists and student emails](wiki/Facilitators)
 * [Add a course](wiki/Add-a-course)
