@@ -19,8 +19,6 @@
 
 * [Data structure](wiki/Data-structure)
 
-***
-
 ### Project coordination
 
 * [Plan](wiki/Plan)
