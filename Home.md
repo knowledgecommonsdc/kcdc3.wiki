@@ -5,7 +5,7 @@
 * [Manually cancel a registration](https://github.com/knowledgecommonsdc/kcdc3/wiki/Manually-cancel-a-registration)
 * [Record student attendance](https://github.com/knowledgecommonsdc/kcdc3/wiki/Record-student-attendance)
 
-### Modules
+### Apps
 
 * [Classes](classes) is the major part of the site. It lists class descriptions, records student enrollment, and displays class documentation. Facilitators and staff can view enrollment, and a new dashboard will let us analyze course and student activity. The app also handles all editorial biographies in the site, whether for teachers, volunteers, or Dojo members.
 
