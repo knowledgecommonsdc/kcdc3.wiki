@@ -15,7 +15,7 @@
 
 * [Squirrel](wiki/squirrel) will let us gather information in forms.
 
-### Technical documentation
+### Developer documentation
 
 * [Data structure](wiki/Data-structure)
 
