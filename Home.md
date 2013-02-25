@@ -2,6 +2,7 @@
 
 * [For facilitators: get class lists and student emails](wiki/Facilitators)
 * [Add a course](wiki/Add-a-course)
+* [Add someone as a facilitator](wiki/Add-a-facilitator)
 * [Manually cancel a registration](wiki/Manually-cancel-a-registration)
 * [Record student attendance](wiki/Record-student-attendance)
 
