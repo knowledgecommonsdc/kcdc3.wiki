@@ -1,3 +1,5 @@
+Welcome! This is a third generation site for Knowledge Commons DC (contact@knowledgecommonsdc.org).
+
 ### Security
 
 **Do not add people as staff.** Staff can view, edit, or destroy anything on the website. Please have new Dojo members talk to the website admins so that they can get an orientation to the site. It'll be cool.
