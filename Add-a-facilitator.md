@@ -1,6 +1,6 @@
 Facilitators can see class lists on the dashboard area of the site. They can access the "facilitator" links on the bottom of class pages.
 
-**DO NOT ADD PEOPLE AS STAFF.** Staff/superuser status lets someone edit everything on the website. Only Dojo members (who've been trained in using the website) should have staff access.
+**Do not add people as staff.** Staff/superuser status lets someone edit everything on the website. Only Dojo members (who've been trained in using the website) should have staff access.
 
 Instead, you should give people access to the courses that they're facilitating.
 
