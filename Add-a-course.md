@@ -45,7 +45,7 @@ Organizers can use the admin interface to add classes and edit details.
 
 **Description**: extended information about a class.
 
-**Thumbnail**: a small image that appears in the class listings (200 px x 200 px maximum).
+**Thumbnail**: a small image that appears in the class listings (200 px x 200 px maximum). *Not yet implemented.*
 
 **Main image**: a larger image that appears in the class detail page (660 px width maximum).
 
@@ -68,7 +68,7 @@ When students register, join the waitlist, or are promoted from the waitlist, th
 
 You can add additional information to the messages.
 
-**Extra text for welcome email**: put plain text addenda to the welcome messages here.
+**Extra text for welcome email**: put plain text addenda to the welcome messages here. This text will be sent to students after they register, and to students after they've been promoted from the waitlist.
 
 ### Post-class documentation
 
@@ -84,6 +84,8 @@ You can add additional information to the messages.
 * `Allow`: students can register.
 * `Prevent`: students cannot register. Enrolled students can cancel, and students will be promoted from the waitlist if spaces become available.
 * `Hide forms`: *not yet implemented.*
+
+**Registration opens**: If registration is set to `auto`, the class will open at this date and time.
 
 Registration and cancellation are disabled after a class' first meeting.
 
