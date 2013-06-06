@@ -20,13 +20,15 @@ There are one-off issues under the [issue tracker](https://github.com/knowledgec
 
 ### Stories and class materials
 
-We used to call this "documentation," but it's a bigger question. How can we more expressively talk about the classes we offer? We start by improving the blog and the class info pages, but we'd also like to share class materials -- notes, lesson plans, outlines, references -- for use by other teachers.
+We used to call this "documentation," but it's a bigger question. How can we more expressively talk about the classes we offer? We start by improving the blog and the class info pages, but we'd also like to share class materials – notes, lesson plans, outlines, references – for use by other teachers.
 
 - Improve the blog
 - Add tagging system
 - Explore ways of collecting class materials from teachers
 - Add maps to class pages?
 - Add more photos or illustrations to class pages
+  - Encourage wranglers to get the images
+  - Figure out how to create quick illustrations?
 
 ### Visualization/analysis
 
