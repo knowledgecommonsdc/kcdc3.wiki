@@ -18,9 +18,9 @@ There are one-off issues under the [issue tracker](https://github.com/knowledgec
 - [Add attendance forms for facilitators](https://github.com/knowledgecommonsdc/kcdc3/issues/16)
 - Create system for reporting on student attendance
 
-### Stories and class materials
+### Stories, class materials, and connections
 
-We used to call this "documentation," but it's a bigger question. How can we more expressively talk about the classes we offer? We start by improving the blog and the class info pages, but we'd also like to share class materials – notes, lesson plans, outlines, references – for use by other teachers.
+We used to call this "documentation," but it's a bigger question. How can we more expressively talk about the classes we offer? We start by improving the blog and the class info pages, but we'd also like to share class materials – notes, lesson plans, outlines, references – for use by other teachers. Last, how can we help to extend teacher/student connections beyond the classroom?
 
 - Improve the blog
 - Add tagging system
@@ -31,6 +31,7 @@ We used to call this "documentation," but it's a bigger question. How can we mor
 - Explore ways of collecting class materials from (willing) teachers
   - How can wranglers get these documents?
   - How should we republish them?
+- What can we do to help keep people connected around shared questions?
 
 ### Visualization/analysis
 
