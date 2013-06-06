@@ -2,7 +2,7 @@ Website projects we're working on. We're glad to get people up to speed.
 
 ### Basics and bug fixes
 
-There are one-off issues under the [issue tracker](https://github.com/knowledgecommonsdc/kcdc3/issues?direction=desc&sort=created&state=open), mostly small. Some Django coding style and logic fixes. Some template and HTML/CSS. 
+- There are one-off issues under the [issue tracker](https://github.com/knowledgecommonsdc/kcdc3/issues?direction=desc&sort=created&state=open), mostly small. Some Django coding style and logic fixes. Some template and HTML/CSS. 
 
 ### Usability
 
