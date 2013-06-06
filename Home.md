@@ -1,10 +1,12 @@
 Welcome! This is a third generation site for Knowledge Commons DC (contact@knowledgecommonsdc.org).
 
-### Security
+### Project coordination
 
-**Do not add people as staff.** Staff can view, edit, or destroy anything on the website. Please have new Dojo members talk to the website admins so that they can get an orientation to the site. It'll be cool.
+* [Plan](wiki/Plan)
 
 ### Start using the site
+
+**Do not add people as staff.** Staff can view, edit, or destroy anything on the website. Please have new Dojo members talk to the website admins so that they can get an orientation to the site. It'll be cool.
 
 * [For facilitators: get class lists and student emails](wiki/Facilitators)
 * [Add a course](wiki/Add-a-course)
@@ -25,7 +27,3 @@ Welcome! This is a third generation site for Knowledge Commons DC (contact@knowl
 ### Developer documentation
 
 * [Data structure](wiki/Data-structure)
-
-### Project coordination
-
-* [Plan](wiki/Plan)
