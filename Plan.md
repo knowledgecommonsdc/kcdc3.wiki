@@ -1,4 +1,4 @@
-Areas for website improvements
+Website projects we're working on. We're glad to get people up to speed. 
 
 ### Basics and bug fixes
 
