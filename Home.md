@@ -6,7 +6,7 @@ Welcome! This is a third generation site for Knowledge Commons DC (contact@knowl
 
 ### Get started
 
-**Security: do not add people as staff, ever.** Staff can view, edit, or destroy anything on the website. Please have new Dojo members talk to the website admins so that they can get an orientation to the site. It'll be cool.
+**Security note: do not add people as staff, ever.** Staff can view, edit, or destroy anything on the website. Please have new Dojo members talk to the website admins so that they can get an orientation to the site. It'll be cool.
 
 * [For facilitators: get class lists and student emails](wiki/Facilitators)
 * [Add a course](wiki/Add-a-course)
