@@ -24,11 +24,13 @@ We used to call this "documentation," but it's a bigger question. How can we mor
 
 - Improve the blog
 - Add tagging system
-- Explore ways of collecting class materials from teachers
 - Add maps to class pages?
 - Add more photos or illustrations to class pages
   - Encourage wranglers to get the images
   - Figure out how to create quick illustrations?
+- Explore ways of collecting class materials from (willing) teachers
+  - How can wranglers get these documents?
+  - How should we republish them?
 
 ### Visualization/analysis
 
