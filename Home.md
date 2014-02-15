@@ -27,3 +27,4 @@ Welcome! This is a third generation site for Knowledge Commons DC (contact@knowl
 ### Developer documentation
 
 * [Data structure](wiki/Data-structure)
+* [Production environment notes](wiki/Production)
