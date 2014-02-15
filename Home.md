@@ -22,7 +22,7 @@ Welcome! This is a third generation site for Knowledge Commons DC (contact@knowl
 
 * [Pigeon](wiki/pigeon) is a blog-posting app. The name comes from the idea of a "pigeon post," carrying the mail with homing pigeons.
 
-* [Squirrel](wiki/squirrel) will let us gather information in forms.
+* [Squirrel](wiki/squirrel) helps us handle administrative tasks.
 
 ### Developer documentation
 
