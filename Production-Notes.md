@@ -2,7 +2,7 @@
 
 The original tables were created on an older version of MySQL using MyISAM as the database engine. There's a newer version of MySQL on our AWS environment, one that supports InnoDB, but we can't create foreign key relationships between MyISAM and InnoDB tables. This means that we need to create new tables with MyISAM.
 
-We can run South per usual. You do need to take two extra steps when running migrations that create tables. There's a line in settings/prod.py, under DATABASE:
+We can run South per usual. You do need to take two extra steps when running migrations that create tables. There's a line in settings/prod.py, under DATABASE. It's normally commented-out.
 
         # 'STORAGE_ENGINE': 'MYISAM',	 # Uncomment this when creating new tables	  
 
