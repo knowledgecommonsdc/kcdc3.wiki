@@ -1,4 +1,4 @@
-To cancel a class that's been posted to the site:
+#### To cancel a class:
 
 1. Find the class in the backend and check the "canceled" checkbox.
    Save the class. The class will be 
