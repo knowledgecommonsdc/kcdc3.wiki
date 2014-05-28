@@ -14,4 +14,4 @@ To cancel a class that's been posted to the site:
 4. Similarly, you can also set the class to "removed" if you want 
    to pretend that the class never even existed. This is not required.
 
-Do not delete classes if they were ever published or if we are likely to run them again. (In general, we do not delete data from the site.)
+You'll note that we're marking classes as canceled and, sometimes, changing their publishing status. Do not delete classes if they were ever published or if we are likely to run them again. (In general, we do not delete data from the site.)
