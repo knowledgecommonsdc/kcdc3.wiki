@@ -1,5 +1,7 @@
 Welcome! This is a third generation site for Knowledge Commons DC (contact@knowledgecommonsdc.org).
 
+#### About administrative access
+
 **Do not add people as staff.** Staff can view, edit, or destroy anything on the website. Please have new Dojo members talk to the website admins so that they can get an orientation to the site. (We assign new Dojo members to the `dojo` permissions group, rather than making them superusers.)
 
 ### Get started
