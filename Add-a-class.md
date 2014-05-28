@@ -22,7 +22,9 @@ Organizers can use the admin interface to add classes and edit details.
 
 **Session**: Choose a session that this event should be part of. Customarily, all events are nominally part of a session. Usually events after the closing party become part of the next session.
 
-**Location**: can be blank. Do not type in the text field or edit the location ID numbers that appear there. Instead, click on the magnifying glass. A popup window will appear, offering a list of existing locations. Click on a location name to use that location. If you need to add a new location, press the "+ Add location" button -- see **Location fields** for more information.
+**Location**: Do not type in the text field or edit the location ID numbers that appear there. Instead, click on the magnifying glass. A popup window will appear, offering a list of existing locations. Click on a location name to use that location. If you need to add a new location, press the "+ Add location" button -- see **Location fields** for more information.
+
+**Partner**: organization with whom we're partnering to provide the space. Can be blank.
 
 **Status**: controls where this event should appear on the site.
 
@@ -32,6 +34,8 @@ Organizers can use the admin interface to add classes and edit details.
 * `Removed` events do not appear on the website. Internally, we understand that these events have been de-published for some reason. (Under our workflow, we try to avoid deleting information outright.) *To be implemented fully; right now they just don't show up in listings.*
 
 **Featured**: if this box is checked, the event is more likely to appear on the front page of the site.
+
+**Canceled**: check this box to mark a class as canceled, prevent student registrations, and stop auto reminder emails from going out. (Parts of the backend code use the UK spelling, "cancelled". Whatever.)
 
 ### Teachers/facilitators
 
@@ -76,7 +80,7 @@ You can add additional information to the messages.
 
 ### Registration
 
-**Max students**: number of students who can enroll before the class goes to waitlist or closes. (Defaults to 999 -- leave this at 999 in order to allow nearly-unlimited registrations.) [Later, we will fix this so that a blank field means unlimited.]
+**Max students**: number of students who can enroll before the class goes to waitlist or closes. (Defaults to 999 -- leave this at 999 in order to allow nearly-unlimited registrations.)
 
 **Registration status**: controls whether registration buttons are available for students.
 
