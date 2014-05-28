@@ -1,7 +1,7 @@
 To cancel a class that's been posted to the site:
 
 1. Find the class in the backend and check the "canceled" checkbox.
-   Save the class. Without further action by you, the class will be 
+   Save the class. The class will be 
    marked as canceled on the site, registered students won't receive 
    reminder emails, and new students won't be able to sign up. 
 
