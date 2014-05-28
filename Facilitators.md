@@ -17,6 +17,6 @@ Remember to CC: the contact@knowledgecommonsdc.org address for all student corre
 
 ### Future
 
-We will add email forms and attendance records, probably later in fall 2012.
+We will add email forms and attendance records.
 
 ***
