@@ -27,6 +27,7 @@ Welcome! This is a third generation site for Knowledge Commons DC (contact@knowl
 
 * [Data structure](wiki/Data-structure)
 * [Production environment notes](wiki/Production)
+* [Testing reminder emails](wiki/reminder-emails)
 
 ### Project coordination
 
