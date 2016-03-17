@@ -6,6 +6,8 @@ The most current version of this document is part of the _KCDC Manual_ in Google
 
 **Do not add people as staff.** Staff can view or edit anything on the website. Please have new Dojo members talk to the website admins so that they can get an orientation to the site. (We assign new Dojo members to the `dojo` permissions group, rather than making them superusers.) Assign volunteer facilitators class-by-class.
 
+#### Changing registrations
+
 If you change a registration by hand, you need to email the student, because they won't get automated emails about the change.
 
 ### Get started
