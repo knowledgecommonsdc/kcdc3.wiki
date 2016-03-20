@@ -49,9 +49,13 @@ Organizers can use the admin interface to add classes and edit details.
 
 **Description**: extended information about a class.
 
-**Thumbnail**: a small image that appears in the class listings (200 px x 200 px maximum). *Not yet implemented.*
+**Thumbnail**: a small image that appears in the class listings (432 px maximum width). 
 
-**Main image**: a larger image that appears in the class detail page (660 px width maximum).
+**Main image**: a larger image that appears in the class detail page (660 px maximum width).
+
+_For main image and thumbnail, compress your image for the web, and don't exceed the maximum dimensions 
+unless you can explain why you need a high-resolution image. (You almost certainly don't.) 
+If you don't know how to do this, ask for help._
 
 ### More pre-class details and additional dates
 
