@@ -91,7 +91,7 @@ You can add additional information to the messages.
 * `Auto`: automatically open/close registration based on the settings for the class' session.
 * `Allow`: students can register.
 * `Prevent`: students cannot register. Enrolled students can cancel, and students will be promoted from the waitlist if spaces become available.
-* `Hide forms`: *not yet implemented.*
+* `Hide forms`: students cannot register, and there is no indication that they should register.
 
 **Registration opens**: If registration is set to `auto`, the class will open at this date and time.
 
