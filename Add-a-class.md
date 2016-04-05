@@ -103,7 +103,7 @@ Registration and cancellation are disabled after a class' first meeting.
 
 ### Registrations
 
-This area allows direct access to student registrations. The information can be useful, but it is presented in a more usable and user-friendly form in the **Facilitator area**. We should rarely have to add registrations, and we never delete real user registrations. Add/delete registrations only if you are absolutely certain that you know what you are doing.
+This area allows direct access to student registrations. The information can be useful, but it is presented in a more usable and user-friendly form in the **Facilitator area**. We should rarely have to add registrations, and we never delete real user registrations. Add registrations only if you are absolutely certain that you know what you are doing.
 
 About the only thing that you are likely to use in this area is the attendance field. That, too, will move to the **Facilitator area** as we improve the site.
 
