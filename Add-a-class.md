@@ -39,7 +39,9 @@ Organizers can use the admin interface to add classes and edit details.
 
 ### Teachers/facilitators
 
-**Teacher bios**: click on the magnifying glass to select a teacher bio from a list or to add a new entry. Delete the teacher ID in the box to remove a teacher. You can add more than one teacher -- click the magnifying glass to add additional bios. (See **Teachers** for more details.)
+**Teacher bios**: click on the magnifying glass to select a teacher bio from a list or to add a new entry. Delete the teacher ID in the box to remove a teacher. You can add more than one teacher -- click the magnifying glass to add additional bios. 
+
+If you'd like to provide a custom teacher bio, just for this class, you can add text in the **Alternative teacher bio text for this class** box under **More details**. This text replaces the teacher's regular bio.
 
 **Facilitators**: to assign a facilitator to a class, click on the magnifying glass and find the facilitator's account. The facilitator will be able to review enrollment for the class. As with teacher bios, you can add more than one facilitator. It's generally easiest to have facilitators sign up, and then give them access.
 
