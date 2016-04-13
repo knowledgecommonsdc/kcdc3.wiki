@@ -12,7 +12,9 @@ Organizers can use the admin interface to add classes and edit details.
 
 ## Event fields
 
-**Title**: name of the course (required)
+**Title**: name of the course (required). 
+
+Basic English-language characters (A–Z, 0–9, colons, commas, en-dashes, and the like) will work, but because of a [bug](https://github.com/knowledgecommonsdc/kcdc3/issues/139), you should not use other characters like diacriticals and curly quotes.
 
 **Slug**: forms part of the web address for the class. The admin interface generates a slug from the title. You should rarely have to edit this, but you may shorten the slug in order to create more manageable URLs. (Required; must be unique; may not contain spaces or special characters)
 
