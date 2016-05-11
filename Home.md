@@ -1,6 +1,8 @@
 Welcome! This is a third generation site for Knowledge Commons DC (contact@knowledgecommonsdc.org).
 
-#### About administrative access
+#### Basics
+
+**Respect user privacy.** Student names, contact information, enrollment, and attendance is confidential. Do not give it to anyone outside of the KCDC organizing team, and do not share it with teachers. (That's right: we do not provide student contact information to teachers.)
 
 **Do not add people as staff.** Staff can view or edit anything on the website. Please have new Dojo members talk to the website admins so that they can get an orientation to the site. (We assign new Dojo members to the `dojo` permissions group, rather than making them superusers.) Assign volunteer facilitators class-by-class.
 
