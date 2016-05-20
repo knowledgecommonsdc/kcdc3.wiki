@@ -11,7 +11,9 @@
    for registered students, and tell them not to attend unless they
    wish to be alone.
 
-4. Similarly, you can also set the class to "removed" if you want 
+#### An alternative
+
+You can also set the class to "removed" if you want 
    to pretend that the class never even existed. This is not required.
 
 #### Avoid deleting classes
