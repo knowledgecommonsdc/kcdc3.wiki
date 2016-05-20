@@ -11,7 +11,7 @@
    for registered students, and tell them not to attend unless they
    wish to be alone.
 
-#### An alternative
+#### Wait, I don't want the class to show up on the site at all!
 
 You can also set the class to "removed" if you want 
    to pretend that the class never even existed. This is not required.
