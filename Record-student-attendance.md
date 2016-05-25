@@ -11,7 +11,7 @@ Here's how to record different cases:
 - If a student attended, record them as "Yes".
 - If a student did not attend, record them as "No." 
 - If you're not sure or you don't have information, leave the student as "Unknown."
-- Do not change the status of those who canceled or were waitlisted. Leave them as "Unknown."
+- You do not need to change the status of those who canceled or were waitlisted. You can leave them as "Unknown."[^1] 
 - In the unusual case that an energetic student attended, despite being on the waitlist or having cancelled, you should mark them as "Yes." 
 - If a student attended but was not registered, do not record their attendance on the website. Do note their presence when you fill out the classes spreadsheet.
 
@@ -20,3 +20,5 @@ Don't worry about whether the students were late-promoted from the waitlist; we 
 Students are represented here by username, not by full name &ndash; hardly ideal. Eventually, facilitators will be able to record attendance using a form on the class list/student email area, on the front end of the site. 
 
 In recording attendance on the spreadsheet: The number in the "Number of students in attendance" field should indicate the total number of people who attended NOT COUNTING the facilitator, documentarian, and/or dojo. If non-registered people show up, add a note to the field. It should say, "Includes 4 non-registered." Let's not call them randos anymore.
+
+[^1]: For students who canceled or remained on the waitlist, "No" and "Unknown" attendance will count the same in our reports.
