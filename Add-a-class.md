@@ -61,6 +61,8 @@ _For main image and thumbnail, compress your image for the web, and don't exceed
 unless you can explain why you need a high-resolution image. (You almost certainly don't.) 
 If you don't know how to do this, ask for help._
 
+Logos should almost always be set to display in "small" format. "Large" format makes our site look like a series of advertisements.
+
 ### More pre-class details and additional dates
 
 **Pre-class details**: this text appears later on the class detail page.
