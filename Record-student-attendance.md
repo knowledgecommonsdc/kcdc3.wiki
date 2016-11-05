@@ -19,4 +19,4 @@ Don't worry about whether the students were late-promoted from the waitlist; we 
 
 Students are represented here by username, not by full name &ndash; hardly ideal. Eventually, facilitators will be able to record attendance using a form on the class list/student email area, on the front end of the site. 
 
-In recording attendance on the spreadsheet: The number in the "Number of students in attendance" field should indicate the total number of people who attended NOT COUNTING the facilitator, documentarian, and/or dojo. If non-registered people show up, add a note to the field. It should say, "Includes 4 non-registered." Let's not call them randos anymore.
+In recording attendance on the spreadsheet: The number in the "Number of students in attendance" field should indicate the total number of people who attended NOT COUNTING the facilitator, documentarian, and/or unregistered dojo. If non-registered people show up, add a note to the field. It should say, "Includes 4 non-registered." Let's not call them randos anymore.
