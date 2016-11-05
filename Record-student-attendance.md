@@ -12,7 +12,7 @@ Here's how to record different cases:
 - If a student did not attend, record them as "No." 
 - If you're not sure or you don't have information, leave the student as "Unknown."
 - You do not need to change the status of those who canceled or were waitlisted. You can leave them as "Unknown." ("No" and "Unknown" attendance will count the same in our reports.)
-- In the unusual case that an energetic student attended, despite being on the waitlist or having cancelled, you should mark them as "Yes." 
+- In the unusual case that an energetic student attended, despite being on the waitlist or having cancelled, you should mark them as "Unknown" and note their presence on the classes spreadsheet. 
 - If a student attended but was not registered, do not record their attendance on the website. Do note their presence when you fill out the classes spreadsheet.
 
 Don't worry about whether the students were late-promoted from the waitlist; we know when people came off the waitlist and when they cancelled. The only information we don't have is whether those students showed up for the class. 
